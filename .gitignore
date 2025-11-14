@@ -1,0 +1,93 @@
+# === Python Virtual Environment ===
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# === Python Cache & Bytecode ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.ipynb_checkpoints/
+
+# === VS Code Settings ===
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# === PyCharm / IDE ===
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# === Jupyter Notebooks ===
+.ipynb_checkpoints
+
+# === ChromaDB Persistence (Vector DB) ===
+chroma/
+chromadb/
+*.db
+*.sqlite
+*.sqlite3
+
+# === Ollama (no need to commit models) ===
+# Ollama models are pulled via `ollama pull`, not committed
+# If you ever save model files locally, ignore them:
+*.bin
+*.gguf
+ollama_models/
+
+# === Environment Variables ===
+.env
+.env.local
+.env.*.local
+
+# === macOS ===
+.DS_Store
+._*
+
+# === Windows ===
+Thumbs.db
+Desktop.ini
+
+# === Logs & Temp ===
+*.log
+tmp/
+temp/
+
+# === Build / Distribution ===
+build/
+dist/
+*.egg-info/
+*.egg
+*.dist-info/
+*.whl
+
+# === LangChain / Local Experiments ===
+example.txt
+*.tmp
+*.bak
+*.swp
+*~
+
+# === Git ===
+.git/
+.gitignore~
